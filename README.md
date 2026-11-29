@@ -1,8 +1,7 @@
 # ✨ Zoya — Real-Time Emotionally Aware Voice AI
 
 <div align="center">
-  <!-- Replace the link below with the actual path to your screenshot in the repo -->
-  <img src="zoya.jpeg" alt="Zoya AI Interface" width="800" />
+  <img src="./assets/zoya.jpeg" alt="Zoya AI Interface" width="800" />
   <br />
   <p>
     <strong>A low-latency, conversational voice companion featuring live sentiment tracking, contextual memory, and an interactive holographic UI.</strong>
@@ -20,17 +19,17 @@
 
 ## 🌟 Key Features
 
-* **🎙️ Real-Time Voice Streaming:** Bi-directional, low-latency audio recording and playback (`AudioRecorder`, `AudioStreamer`, and `LiveSession`) for natural, uninterrupted conversations.
-* **💜 Live Emotion & Persona Engine:** Dynamically tracks and reflects conversational mood (`+ HAPPY`) with customizable persona settings (`PersonaModal`, `PersonaBadge`).
+* **🎙️ Real-Time Voice Streaming:** Bi-directional, low-latency audio capture and playback (`AudioRecorder`, `AudioStreamer`, and `LiveSession`) for natural, uninterrupted conversations.
+* **💜 Live Emotion & Persona Engine:** Dynamically tracks and displays conversational mood (`+ HAPPY`) alongside customizable persona settings (`PersonaModal`, `PersonaBadge`).
 * **🧠 Contextual Memory Recall:** Remembers key details across interactions (`Memory` counter) to keep responses personal and relevant.
-* **🌌 Reactive Holographic UI:** Features an atmospheric dark-mode canvas (`AtmosphereBackground`), real-time audio waveform (`WaveformBar`), and an interactive visual orb (`OrbVisualizer`).
-* **🎉 Dynamic Celebrations & Multi-Language Support:** Built-in support for multiple languages, quick prompts, tool execution toasts, and special occasion overlays.
+* **🌌 Reactive Holographic UI:** Features an atmospheric dark-mode background (`AtmosphereBackground`), live audio waveform (`WaveformBar`), and a dynamic visual orb (`OrbVisualizer`).
+* **🎉 Dynamic Celebrations & Multi-Language Support:** Built-in support for multiple languages (`languages.ts`), quick prompts (`QuickPrompts`), tool execution toasts (`ToolToast`), and special occasion overlays (`CelebrationOverlay`, `SpecialOccasionsModal`).
 
 ---
 
 ## 🛠️ Tech Stack & Architecture
 
-* **Frontend:** React, TypeScript, Vite, CSS3
+* **Frontend:** React, TypeScript, Vite
 * **Backend / Runtime:** Bun / Node.js (`server.ts`)
 * **Audio Pipeline:** Custom Web Audio API handlers (`AudioRecorder.ts` & `AudioStreamer.ts`) connected to a real-time `LiveSession` client.
 
@@ -70,22 +69,25 @@ Make sure you have [Bun](https://bun.sh) (or Node.js) installed on your machine.
 ## 📂 Project Structure
 
 ```text
+├── assets/
+│   └── zoya.jpeg              # Interface preview screenshot
 ├── server.ts                  # Backend server & real-time session handling
 ├── src/
 │   ├── components/            # UI components (OrbVisualizer, WaveformBar, PersonaModal, etc.)
 │   ├── services/              # Core audio & session logic (AudioRecorder, AudioStreamer, LiveSession)
-│   ├── data/                  # Language configurations
+│   ├── data/                  # Language configurations (languages.ts)
 │   ├── App.tsx                # Main application state & layout
 │   └── types.ts               # TypeScript interfaces
-└── package.json
+└── package.json               # Project dependencies and scripts
 ```
 
 ---
 
 ## 🤝 Contributing
 
-Contributions, issues, and feature requests are welcome! Feel free to check the issues page if you want to contribute.
+Contributions, issues, and feature requests are welcome! Feel free to open an issue or submit a pull request.
 
 ## 📝 License
 
 This project is open-source and available under the [MIT License](LICENSE).
+
