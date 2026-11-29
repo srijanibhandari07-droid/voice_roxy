@@ -1,19 +1,12 @@
 # ✨ Zoya — Real-Time Emotionally Aware Voice AI
 
 <div align="center">
-  <img src="C:\Users\srija\Downloads\zoya.jpeg" alt="Zoya AI Interface" width="800" />
+  <img src="C:\Users\srija\Downloads\zoya.jpeg" " width="800" />
   <br />
   <p>
     <strong>A low-latency, conversational voice companion featuring live sentiment tracking, contextual memory, and an interactive holographic UI.</strong>
   </p>
 
-  <p>
-    <img src="https://shields.io" alt="TypeScript" />
-    <img src="https://shields.io" alt="React" />
-    <img src="https://shields.io" alt="Vite" />
-    <img src="https://shields.io" alt="Bun" />
-  </p>
-</div>
 
 ---
 
