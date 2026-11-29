@@ -1,4 +1,4 @@
-# ✨ Zoya — Real-Time Emotionally Aware Voice AI
+# Roxy✨  — Real-Time Emotionally Aware Voice AI
 
 <div align="center">
   <img src="C:\Users\srija\Downloads\zoya.jpeg" " width="800" />
