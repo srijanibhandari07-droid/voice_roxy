@@ -2,7 +2,7 @@
 
 <div align="center">
   <!-- Replace the link below with the actual path to your screenshot in the repo -->
-  <img src="./assets/zoya-preview.png" alt="Zoya AI Interface" width="800" />
+  <img src="./assets/zoya.jpeg" alt="Zoya AI Interface" width="800" />
   <br />
   <p>
     <strong>A low-latency, conversational voice companion featuring live sentiment tracking, contextual memory, and an interactive holographic UI.</strong>
